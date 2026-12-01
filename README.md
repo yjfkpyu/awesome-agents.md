@@ -41,6 +41,7 @@ Real-world projects implementing AGENTS.md, AGENT.md, or CLAUDE.md for AI agent 
 ### Development Tools & Frameworks
 
 - [Archon/AGENTS.md](https://github.com/coleam00/Archon/blob/main/AGENTS.md) - Beta release of Archon OS - the knowledge and task management backbone for AI coding assistants. ([source](https://github.com/coleam00/Archon))
+- [AgentLock-Harness/AGENTS.md](https://github.com/yjfkpyu/AgentLock-Harness/blob/main/AGENTS.md) - Zero-dependency engineering guardrails, 6-host rule compiler, 5-layer doc-code anti-drift, offline Web Console (`alh ui`), and Token/Cache ablation benchmark for AI coding agents. ([source](https://github.com/yjfkpyu/AgentLock-Harness))
 
 ### AI Code Generation
 
